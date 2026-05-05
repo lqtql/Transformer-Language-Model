@@ -61,4 +61,16 @@ Transformer-Language-Model 是一个旨在**解剖现代大语言模型（LLM）
 ```bash
 git clone [https://github.com/lqtql/Transformer-Language-Model.git](https://github.com/lqtql/Transformer-Language-Model.git)
 cd Transformer-Language-Model
+python3 -m venv venv
+source venv/bin/activate
 pip install -r requirements.txt
+```
+
+## 🎯 生成样例 (Generation Showcase)
+Prompt: Once upon a time,
+
+Model Output (15M):
+
+Once upon a time, there was a little girl named Amy. She loved to cook with her mom. They cooked yummy food together. Amy was very happy when she cooked.
+One day, Amy wanted to make a cake. She asked her mom, "Can I make a cake for you?" Her mom said, "Yes, you can." Amy was very happy. She put all the things she could to make the cake.
+Amy and her mom made the cake. They put candles on it. When the cake was done, they put it in the oven. They waited for the cake to bake. When it was done, they took it out of the oven. It was the best cake they ever had.
